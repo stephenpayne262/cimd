@@ -4,7 +4,6 @@
   "redirect_uris": [
     "http://127.0.0.1:*",
     "http://localhost:*"
-]
   ],
   "grant_types": [
     "authorization_code",
